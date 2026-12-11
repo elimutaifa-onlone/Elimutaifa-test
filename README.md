@@ -1,5 +1,6 @@
 # ElimuTaifa Education Information Platform
 
+
 ElimuTaifa is an independent education-information and announcement platform for students, parents, teachers, schools and organisations. Its wider mission covers education announcements, examination results, selection information, admission updates and other useful opportunities. The currently implemented result service provides dedicated search pages for several Tanzanian national examination levels.
 
 ElimuTaifa is not affiliated with, endorsed by, sponsored by, or operated by the Government of Tanzania, NECTA, NACTVET, TCU, TIE, or any other government institution. Information originating from an external organisation should be verified with that organisation.
