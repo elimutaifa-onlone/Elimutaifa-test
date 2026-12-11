@@ -1,0 +1,89 @@
+.lookup-guide {
+    margin-top: 18px;
+    padding: clamp(16px, 3vw, 24px);
+    border: 1px solid #dce5ef;
+    border-radius: 16px;
+    background: #fff;
+    color: #263c57;
+    line-height: 1.55;
+}
+
+.lookup-guide h2 {
+    margin: 0 0 14px;
+    color: #031b4e;
+    font-size: clamp(1.1rem, 2vw, 1.375rem);
+    line-height: 1.3;
+}
+
+.lookup-guide .lookup-guide-steps {
+    display: grid;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.lookup-guide-steps li {
+    padding: 10px 12px;
+    border-inline-start: 3px solid #087447;
+    border-radius: 6px;
+    background: #f2f6fa;
+    overflow-wrap: anywhere;
+}
+
+.lookup-guide-steps h3 {
+    margin: 0 0 3px;
+    color: #031b4e;
+    font-size: 1rem;
+}
+
+.lookup-guide p {
+    margin: 0;
+    font-size: .9375rem;
+}
+
+.lookup-guide .lookup-guide-source {
+    margin-top: 14px;
+}
+
+.lookup-guide-source a {
+    display: inline-block;
+    padding: 8px 0;
+    color: #086440;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.lookup-guide-source a:focus-visible {
+    outline: 2px solid #087447;
+    outline-offset: 3px;
+}
+
+.school-lookup-help {
+    margin: 0;
+    border: 1px solid #d4e4ef;
+    border-radius: 10px;
+    background: #f2f6fa;
+    color: #18334f;
+    font-size: .875rem;
+    line-height: 1.5;
+}
+
+.school-lookup-help summary {
+    padding: 9px 12px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.school-lookup-help summary:focus-visible {
+    outline: 2px solid #087447;
+    outline-offset: -3px;
+}
+
+.school-lookup-help ul {
+    display: grid;
+    gap: 6px;
+    margin: 0;
+    padding: 0 14px 10px 30px;
+}
